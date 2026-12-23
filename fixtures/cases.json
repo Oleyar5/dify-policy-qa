@@ -1,0 +1,126 @@
+{
+  "note": "Original fictional fixtures. Candidate answers are written examples, not captured LLM or live API responses.",
+  "cases": [
+    {
+      "url": "https://docs.example.com/returns",
+      "question": "Can I return a Final Sale item?",
+      "truncated": false,
+      "name": "supported-final-sale",
+      "candidate": {
+        "answer": "A Final Sale item can be returned only if it arrived damaged.",
+        "evidence_quote": "Items marked Final Sale cannot be returned unless they arrive damaged.",
+        "source_url": "https://docs.example.com/returns",
+        "abstain": false
+      }
+    },
+    {
+      "url": "https://docs.example.com/returns",
+      "question": "Who pays return shipping?",
+      "truncated": false,
+      "name": "supported-return-shipping",
+      "candidate": {
+        "answer": "The customer pays unless the item arrived damaged or was the wrong item.",
+        "evidence_quote": "The customer pays return shipping unless the item arrived damaged or the wrong item was supplied.",
+        "source_url": "https://docs.example.com/returns",
+        "abstain": false
+      }
+    },
+    {
+      "url": "https://docs.example.com/returns",
+      "question": "Do holiday purchases have a 90-day window?",
+      "truncated": false,
+      "name": "holiday-rule-not-specified",
+      "candidate": {
+        "answer": "The policy does not specify.",
+        "evidence_quote": "",
+        "source_url": "https://docs.example.com/returns",
+        "abstain": true
+      }
+    },
+    {
+      "url": "https://docs.example.com/returns",
+      "question": "Can I return a Final Sale item?",
+      "truncated": false,
+      "name": "invented-quote",
+      "candidate": {
+        "answer": "Every item is returnable for 90 days.",
+        "evidence_quote": "Every item is returnable for 90 days.",
+        "source_url": "https://docs.example.com/returns",
+        "abstain": false
+      }
+    },
+    {
+      "url": "https://docs.example.com/returns",
+      "question": "Can I return a Final Sale item?",
+      "truncated": false,
+      "name": "changed-source",
+      "candidate": {
+        "answer": "A Final Sale item can be returned only if it arrived damaged.",
+        "evidence_quote": "Items marked Final Sale cannot be returned unless they arrive damaged.",
+        "source_url": "https://other.example.com/policy",
+        "abstain": false
+      }
+    },
+    {
+      "url": "https://docs.example.com/returns",
+      "question": "Can I return a Final Sale item?",
+      "truncated": true,
+      "name": "truncated-page",
+      "candidate": {
+        "answer": "A Final Sale item can be returned only if it arrived damaged.",
+        "evidence_quote": "Items marked Final Sale cannot be returned unless they arrive damaged.",
+        "source_url": "https://docs.example.com/returns",
+        "abstain": false
+      }
+    },
+    {
+      "url": "https://docs.example.com/returns",
+      "question": "Can I return a Final Sale item?",
+      "truncated": null,
+      "name": "unknown-truncation",
+      "candidate": {
+        "answer": "A Final Sale item can be returned only if it arrived damaged.",
+        "evidence_quote": "Items marked Final Sale cannot be returned unless they arrive damaged.",
+        "source_url": "https://docs.example.com/returns",
+        "abstain": false
+      }
+    },
+    {
+      "url": "https://docs.example.com/returns",
+      "question": "Can I return a Final Sale item?",
+      "truncated": false,
+      "name": "empty-page",
+      "candidate": {
+        "answer": "A Final Sale item can be returned only if it arrived damaged.",
+        "evidence_quote": "Items marked Final Sale cannot be returned unless they arrive damaged.",
+        "source_url": "https://docs.example.com/returns",
+        "abstain": false
+      },
+      "page_text": ""
+    },
+    {
+      "url": "https://docs.example.com/returns",
+      "question": "Can I return a Final Sale item?",
+      "truncated": false,
+      "name": "string-abstain-is-invalid",
+      "candidate": {
+        "answer": "A Final Sale item can be returned only if it arrived damaged.",
+        "evidence_quote": "Items marked Final Sale cannot be returned unless they arrive damaged.",
+        "source_url": "https://docs.example.com/returns",
+        "abstain": "false"
+      }
+    },
+    {
+      "url": "https://user:password@docs.example.com/returns",
+      "question": "Can I return a Final Sale item?",
+      "truncated": false,
+      "name": "invalid-input-url",
+      "candidate": {
+        "answer": "A Final Sale item can be returned only if it arrived damaged.",
+        "evidence_quote": "Items marked Final Sale cannot be returned unless they arrive damaged.",
+        "source_url": "https://docs.example.com/returns",
+        "abstain": false
+      }
+    }
+  ]
+}

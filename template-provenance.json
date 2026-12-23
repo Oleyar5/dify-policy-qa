@@ -1,0 +1,36 @@
+{
+  "source_repository": "https://github.com/nstdata-ai/dify-plugin-nstdata-crawl",
+  "source_commit": "fafc5057b0ce5472a1b9621b93cd8c3406277420",
+  "reference_export": "examples/workflows/b2b-prospect-research.marketplace.en.yml",
+  "dsl_version": "0.7.0",
+  "scrape_provider": "nstdata-dev/nstdata-crawl/nstdata-crawl",
+  "scrape_tool": "scrape",
+  "model": {
+    "provider": "langgenius/deepseek/deepseek",
+    "name": "deepseek-flash",
+    "mode": "chat",
+    "completion_params": {
+      "temperature": 0,
+      "max_tokens": 1200,
+      "thinking": false,
+      "response_format": "json_object"
+    }
+  },
+  "dependencies": [
+    {
+      "type": "marketplace",
+      "value": {
+        "marketplace_plugin_unique_identifier": "nstdata-dev/nstdata-crawl:0.3.0@96ebe89826e1c2c48bb847b8f97d50e0a2ba83f63e12327f62edf3a47e9e5b3d",
+        "version": "0.3.0"
+      }
+    },
+    {
+      "type": "marketplace",
+      "value": {
+        "marketplace_plugin_unique_identifier": "langgenius/deepseek:0.0.29@8aff4576395a45520e0637a2c46226c742e188a56ff3b85045357fbe551277d0",
+        "version": "0.0.29"
+      }
+    }
+  ],
+  "validation_scope": "Local source/schema compatibility checks and execution of all embedded Python functions. No Dify server or Studio import and no authenticated model/tool run."
+}

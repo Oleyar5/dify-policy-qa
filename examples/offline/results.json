@@ -1,0 +1,116 @@
+{
+  "mode": "offline-fixtures",
+  "note": "Original fictional fixtures. Candidate answers are written examples, not captured LLM or live API responses.",
+  "cases": [
+    {
+      "case": "supported-final-sale",
+      "result": {
+        "status": "quoted_answer",
+        "answer": "A Final Sale item can be returned only if it arrived damaged.",
+        "evidence_quote": "Items marked Final Sale cannot be returned unless they arrive damaged.",
+        "source_url": "https://docs.example.com/returns",
+        "abstain": false,
+        "reason": "The quote and source passed literal checks; review whether the quote supports the answer."
+      }
+    },
+    {
+      "case": "supported-return-shipping",
+      "result": {
+        "status": "quoted_answer",
+        "answer": "The customer pays unless the item arrived damaged or was the wrong item.",
+        "evidence_quote": "The customer pays return shipping unless the item arrived damaged or the wrong item was supplied.",
+        "source_url": "https://docs.example.com/returns",
+        "abstain": false,
+        "reason": "The quote and source passed literal checks; review whether the quote supports the answer."
+      }
+    },
+    {
+      "case": "holiday-rule-not-specified",
+      "result": {
+        "status": "no_supported_answer",
+        "answer": "The supplied policy does not provide an answer that passed the evidence checks.",
+        "evidence_quote": "",
+        "source_url": "https://docs.example.com/returns",
+        "abstain": true,
+        "reason": "The model found insufficient evidence in this page."
+      }
+    },
+    {
+      "case": "invented-quote",
+      "result": {
+        "status": "needs_review",
+        "answer": "The supplied policy does not provide an answer that passed the evidence checks.",
+        "evidence_quote": "",
+        "source_url": "https://docs.example.com/returns",
+        "abstain": true,
+        "reason": "The evidence quote does not occur verbatim in the collected page."
+      }
+    },
+    {
+      "case": "changed-source",
+      "result": {
+        "status": "needs_review",
+        "answer": "The supplied policy does not provide an answer that passed the evidence checks.",
+        "evidence_quote": "",
+        "source_url": "https://docs.example.com/returns",
+        "abstain": true,
+        "reason": "The response changed the requested source URL."
+      }
+    },
+    {
+      "case": "truncated-page",
+      "result": {
+        "status": "needs_review",
+        "answer": "The supplied policy does not provide an answer that passed the evidence checks.",
+        "evidence_quote": "",
+        "source_url": "https://docs.example.com/returns",
+        "abstain": true,
+        "reason": "The page was truncated or its truncation flag was unavailable."
+      }
+    },
+    {
+      "case": "unknown-truncation",
+      "result": {
+        "status": "needs_review",
+        "answer": "The supplied policy does not provide an answer that passed the evidence checks.",
+        "evidence_quote": "",
+        "source_url": "https://docs.example.com/returns",
+        "abstain": true,
+        "reason": "The page was truncated or its truncation flag was unavailable."
+      }
+    },
+    {
+      "case": "empty-page",
+      "result": {
+        "status": "needs_review",
+        "answer": "The supplied policy does not provide an answer that passed the evidence checks.",
+        "evidence_quote": "",
+        "source_url": "https://docs.example.com/returns",
+        "abstain": true,
+        "reason": "No usable policy text was returned."
+      }
+    },
+    {
+      "case": "string-abstain-is-invalid",
+      "result": {
+        "status": "needs_review",
+        "answer": "The supplied policy does not provide an answer that passed the evidence checks.",
+        "evidence_quote": "",
+        "source_url": "https://docs.example.com/returns",
+        "abstain": true,
+        "reason": "The response requires a boolean abstain field."
+      }
+    },
+    {
+      "case": "invalid-input-url",
+      "result": {
+        "status": "invalid_input",
+        "answer": "The supplied policy does not provide an answer that passed the evidence checks.",
+        "evidence_quote": "",
+        "source_url": "",
+        "abstain": true,
+        "reason": "Enter one public HTTPS policy URL without credentials, port, query or fragment."
+      }
+    }
+  ]
+}
